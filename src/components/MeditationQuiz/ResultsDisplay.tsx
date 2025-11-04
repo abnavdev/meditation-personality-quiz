@@ -11,10 +11,10 @@ interface Props {
 
 const getPersonalityImage = (personality: PersonalityKey): string => {
   const images: Record<PersonalityKey, string> = {
-    quiet: '/src/assets/quiet.PNG',
-    action: '/src/assets/action.PNG',
-    imaginative: '/src/assets/imagine.JPG',
-    social: '/src/assets/social.PNG',
+    quiet: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/quiet_d59js1.png',
+    action: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/action_zh0hze.png',
+    imaginative: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/imagine_xtihgq.jpg',
+    social: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/social_imnand.png',
   };
   return images[personality];
 };

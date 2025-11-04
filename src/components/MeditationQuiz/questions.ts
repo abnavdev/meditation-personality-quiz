@@ -51,7 +51,7 @@ export const personalityResults: Record<PersonalityKey, PersonalityResult> = {
     title: 'The Quiet Observer',
     subtitle: 'You find peace in stillness',
     description: 'You are naturally introspective and find deep calm in silence. Your superpower is self-awareness, and you recharge best when you can step back, breathe, and observe the world around you without judgment.',
-    image: 'quiet.PNG',
+    image: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/quiet_d59js1.png',
     traits: ['Observant', 'Thoughtful', 'Self-aware', 'Calm'],
     recommendations: {
       practices: [
@@ -74,7 +74,7 @@ export const personalityResults: Record<PersonalityKey, PersonalityResult> = {
     title: 'The Action Driver',
     subtitle: 'You thrive with momentum',
     description: 'You are energetic and action-oriented. You channel stress into movement and find balance through physical activity. Your superpower is endless stamina, and you excel at making things happen.',
-    image: 'action.PNG',
+    image: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/action_zh0hze.png',
     traits: ['Energetic', 'Action-oriented', 'Organized', 'Dynamic'],
     recommendations: {
       practices: [
@@ -97,7 +97,7 @@ export const personalityResults: Record<PersonalityKey, PersonalityResult> = {
     title: 'The Imaginative Dreamer',
     subtitle: 'Your mind creates and inspires',
     description: 'You have a rich inner world and love to explore through creativity and imagination. Your superpower is limitless imagination, and you find inspiration in visualization, music, and storytelling.',
-    image: 'imagine.JPG',
+    image: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/imagine_xtihgq.jpg',
     traits: ['Creative', 'Imaginative', 'Artistic', 'Inspiring'],
     recommendations: {
       practices: [
@@ -120,7 +120,7 @@ export const personalityResults: Record<PersonalityKey, PersonalityResult> = {
     title: 'The Social Connector',
     subtitle: 'Connection energizes you',
     description: 'You thrive in community and find meaning through connection. Your superpower is radiating kindness, and you naturally bring people together and make everyone feel included.',
-    image: 'social.PNG',
+    image: 'https://res.cloudinary.com/dsilwpucr/image/upload/v1762252894/social_imnand.png',
     traits: ['Outgoing', 'Caring', 'Compassionate', 'Inclusive'],
     recommendations: {
       practices: [
